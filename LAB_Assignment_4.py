@@ -1,20 +1,23 @@
-import numpy as np
+import statistics
 
-numbers = [10, 20, 30, 40, 50]
+a = float(input("Enter first number: "))
+b = float(input("Enter second number: "))
 
-a = 20
-b = 10
-
+print("\nArithmetic Operations:")
 print("Addition:", a + b)
 print("Subtraction:", a - b)
 print("Multiplication:", a * b)
-print("Division:", a / b)
 
-mean = np.mean(numbers)
-median = np.median(numbers)
-standard_deviation = np.std(numbers)
+if b != 0:
+    print("Division:", a / b)
+else:
+    print("Division not possible")
 
-print("\nStatistical Calculations")
-print("Mean:", mean)
-print("Median:", median)
-print("Standard Deviation:", standard_deviation)
+numbers = [10, 20, 30, 40, 50]
+
+print("\nStatistical Calculations:")
+print("Numbers:", numbers)
+print("Mean:", statistics.mean(numbers))
+print("Median:", statistics.median(numbers))
+print("Standard Deviation:", statistics.stdev(numbers))
+
